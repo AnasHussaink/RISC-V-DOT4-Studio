@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+*.csv
+dot4_log_*.txt
+dot4_board_*.png

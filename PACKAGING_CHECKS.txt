@@ -1,0 +1,10 @@
+Repository packaging checks — 2026-11-21
+PASS: All Python files parse.
+PASS: Four host protocol/reference unittest cases.
+PASS: Local Markdown file/image targets exist.
+PASS: 24 RTL/GUI module copies byte-identical to originals.
+PASS: All packaged files smaller than 25 MiB.
+PASS: GitHub attachment video smaller than 10 MB.
+Original final showcase was decoded with FFmpeg without errors.
+No Vivado rebuild, RTL regression, hardware execution or GUI launch performed during packaging.
+Source reports and bitstream are preserved evidence of the original project.

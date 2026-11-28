@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+=== INTERACTIVE RISC-V DOT4 UART TEST ===
+Starting DOT4 test 1
+PASS Test 1: DOT4 result = 70
+Starting DOT4 test 2
+PASS Test 2: DOT4 result = -70
+Starting DOT4 test 3
+PASS Test 3: DOT4 result = 387
+ALL INTERACTIVE UART DOT4 TESTS PASSED
+$finish called at time : 3885205 ns : File "C:/Users/Midtown Computers/RISC_V_RV32I_CPU/RISC_V_RV32I_CPU.srcs/sim_1/new/tb_uart_interactive.sv" Line 268
+INFO: xsimkernel Simulation Memory Usage: 28512 KB (Peak: 28512 KB), Simulation CPU Usage: 18015 ms

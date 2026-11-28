@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Nov 18 18:14:51 2026
+| Host         : DESKTOP-OU8T4GI running 64-bit major release  (build 9200)
+| Command      : report_methodology -file arty_cpu_wrapper_methodology_drc_routed.rpt -pb arty_cpu_wrapper_methodology_drc_routed.pb -rpx arty_cpu_wrapper_methodology_drc_routed.rpx
+| Design       : arty_cpu_wrapper
+| Device       : xc7a35ticsg324-1L
+| Speed File   : -1L
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 1
++--------+----------+--------------------------------------------------------+--------+
+| Rule   | Severity | Description                                            | Checks |
++--------+----------+--------------------------------------------------------+--------+
+| XDCC-7 | Warning  | Scoped Clock constraint overwritten on the same source | 1      |
++--------+----------+--------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+XDCC-7#1 Warning
+Scoped Clock constraint overwritten on the same source  
+A new clock constraint create_clock overrides a previous scoped clock constraint defined on the same source. It is not recommended to override a scoped (typically an IP) clock constraint and could result in unexpected behaviors.
+New: create_clock -period 10.000 -name sys_clk_pin -waveform {0.000 5.000} [get_ports CLK100MHZ] (Source: C:/Users/Midtown Computers/RISC_V_RV32I_CPU/RISC_V_RV32I_CPU.srcs/constrs_1/new/arty_cpu.xdc (Line: 9))
+Previous: create_clock -period 10.000 [get_ports CLK100MHZ] (Source: c:/Users/Midtown Computers/RISC_V_RV32I_CPU/RISC_V_RV32I_CPU.gen/sources_1/ip/clk_wiz_1/clk_wiz_1.xdc (Line: 53))
+Related violations: <none>
+
+
